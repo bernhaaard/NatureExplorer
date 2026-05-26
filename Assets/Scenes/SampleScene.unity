@@ -3701,6 +3701,8 @@ MonoBehaviour:
   endGamePanel: {fileID: 310013156}
   restartButton: {fileID: 997538415}
   questGiver: {fileID: 301185159}
+  playerMovement: {fileID: 0}
+  cameraController: {fileID: 0}
 --- !u!4 &2112651844
 Transform:
   m_ObjectHideFlags: 0
